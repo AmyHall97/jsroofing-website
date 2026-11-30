@@ -1,0 +1,13 @@
+{
+  // Only used if deploying as a Cloudflare Worker with `npm run deploy`.
+  // Cloudflare Pages (Git import, per the SOP) ignores this file:
+  //   Build command: npm run build   |   Build output directory: dist
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "jsroofing-website",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
