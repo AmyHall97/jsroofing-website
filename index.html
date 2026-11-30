@@ -3,176 +3,139 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Your Roofing Guide Prices | JS Roofing</title>
-  <meta name="robots" content="noindex" />
+  <title>Free Roofing Price Guide | JS Roofing</title>
+  <meta name="description" content="Get your free JS Roofing price guide: rough costs for roof repairs, guttering, fascias & soffits, flat roofs and full re-roofs – before anyone visits." />
   <meta name="theme-color" content="#1f1f1f" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="stylesheet" href="/src/styles.css" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Free Roofing Price Guide | JS Roofing" />
+  <meta property="og:description" content="See what your roofing job is likely to cost before anyone visits. Free and no obligation." />
+  <link rel="stylesheet" href="./styles.css" />
   <!-- TRACKING CODE (Meta Pixel / GA4) GOES HERE WHEN PROVIDED – load async/deferred -->
 </head>
 <body>
 
-  <!-- NAV: logo + CTA only. CTA scrolls to the calendar section. -->
+  <!-- NAV: logo + CTA only. Every clickable element on Page 1 scrolls to #form. -->
   <header class="nav">
     <div class="wrap nav-inner">
-      <img class="nav-logo" src="/images/logo.webp" alt="JS Roofing" width="400" height="179" />
-      <a class="btn" href="#calendar">Book My Call</a>
+      <img class="nav-logo" src="./logo.webp" alt="JS Roofing" width="400" height="179" />
+      <a class="btn" href="#form">Get Your Free Price Guide</a>
     </div>
   </header>
 
   <main>
-    <!-- HEADER: reassurance + full 4-badge strip -->
-    <section class="p2-header">
+    <!-- HERO: two columns – left copy + badges, right GHL form -->
+    <section class="hero">
+      <picture class="hero-bg" aria-hidden="true">
+        <source srcset="./hero-600.webp 600w, ./hero.webp 916w" type="image/webp" sizes="100vw" />
+        <img src="./hero.jpg" alt="" width="916" height="1000" fetchpriority="high" />
+      </picture>
+
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Free roofing price guide</p>
+          <h1>Find out what your roof will cost <span>before anyone visits</span></h1>
+          <p class="sub">
+            Repairs, guttering, fascias &amp; soffits, flat roofs or a full re-roof. Answer a few quick
+            questions and get honest guide prices from JS Roofing, with no pressure and no obligation.
+            <!-- PLACEHOLDER: CURRENT OFFER – add offer line here if JS Roofing is running one, e.g. "[OFFER HEADLINE]" -->
+          </p>
+
+          <!-- TRUST BADGE STRIP (4) – VERIFY every badge with client before launch -->
+          <ul class="badges" aria-label="Why homeowners trust JS Roofing">
+            <li class="badge">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg>
+              <!-- PLACEHOLDER: REVIEW COUNT + PLATFORM (e.g. "103 five-star reviews on MyBuilder") -->
+              [XX] Five-Star Reviews
+            </li>
+            <li class="badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+              <!-- PLACEHOLDER: GUARANTEE LENGTH -->
+              [X]-Year Workmanship Guarantee
+            </li>
+            <li class="badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3Z"/><circle cx="12" cy="13" r="3"/></svg>
+              <!-- VERIFY: photo updates on every job -->
+              Before &amp; After Photos
+            </li>
+            <li class="badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              <!-- VERIFY: fixed written quotes -->
+              Fixed Written Quotes
+            </li>
+          </ul>
+        </div>
+
+        <div class="form-card" id="form">
+          <h2>Get Your Free Price Guide</h2>
+          <p class="form-note">Takes under a minute. No obligation.</p>
+          <div class="embed">
+            <!-- GHL FORM EMBED – PASTED VERBATIM. DO NOT REBUILD. -->
+            <!-- TODO: in GoHighLevel, set this survey's redirect to the live /price-guide URL -->
+            <iframe src="https://api.leadconnectorhq.com/widget/survey/aCFn9CdmWi8t9NyhffHs" style="border:none;width:100%;" scrolling="no" id="aCFn9CdmWi8t9NyhffHs" title="survey" data-cookie-consent="true" data-cookie-consent-provider="auto"></iframe>
+            <script src="https://link.msgsndr.com/js/form_embed.js"></script>
+            <!-- END GHL FORM EMBED -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHORT TRUST SECTION -->
+    <section class="section section-alt">
       <div class="wrap">
-        <p class="eyebrow">Your free price guide</p>
-        <h1>Here's roughly what your roofing job will cost</h1>
-        <p class="lead">
-          These are honest guide prices based on the jobs we do every week. Find the option closest to
-          yours, then book a quick 15-minute call and we'll confirm a fixed written price. No surprises.
-        </p>
-        <!-- TRUST BADGE STRIP (4) – keep identical to Page 1. VERIFY before launch -->
-        <ul class="badges" aria-label="Why homeowners trust JS Roofing">
-          <li class="badge">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></svg>
-            <!-- PLACEHOLDER: REVIEW COUNT + PLATFORM -->
-            [XX] Five-Star Reviews
+        <div class="section-head">
+          <p class="eyebrow">Why homeowners choose JS Roofing</p>
+          <h2>Straight answers, a fair price, and a job done properly</h2>
+        </div>
+        <!-- VERIFY all four points with client before launch -->
+        <ul class="reasons">
+          <li class="reason">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 7c0-5.3-8-5.3-8 0v10"/><path d="M6 13h8M6 21h12"/></svg>
+            <div><h3>Honest pricing</h3><p>A clear guide price up front, then a fixed written quote. No hidden extras.</p></div>
           </li>
-          <li class="badge">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
-            <!-- PLACEHOLDER: GUARANTEE LENGTH -->
-            [X]-Year Workmanship Guarantee
-          </li>
-          <li class="badge">
+          <li class="reason">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3Z"/><circle cx="12" cy="13" r="3"/></svg>
-            Before &amp; After Photos
+            <div><h3>See the problem</h3><p>Photos of what we find before we start, and of the finished work after.</p></div>
           </li>
-          <li class="badge">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-            Fixed Written Quotes
+          <li class="reason">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <div><h3>Only what you need</h3><p>A small repair is quoted as a small repair. No upselling to a new roof.</p></div>
+          </li>
+          <li class="reason">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 11 9-9"/><path d="M14.6 12.6 11.4 9.4 3 18l3 3Z"/></svg>
+            <div><h3>Tidy and reliable</h3><p>We turn up when we say we will and take every scrap of waste away.</p></div>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- GUIDE PRICE CARDS (4) – tiered by type/scope of job.
-         VERIFY tier definitions with client before launch.
-         All prices and stats are PLACEHOLDERS – find "£X" and "[X]" to replace. -->
-    <section class="section section-alt" id="prices">
+    <!-- WHAT THE GUIDE COVERS (no prices on Page 1) -->
+    <section class="section section-dark">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">Guide prices</p>
-          <h2>Which one sounds like your job?</h2>
-          <p>Every roof is different, so your final price is confirmed after a free look at your roof.</p>
+          <p class="eyebrow">What your price guide covers</p>
+          <h2>Every kind of roofing job</h2>
+          <p>Tell us what you need and we'll show you realistic price ranges for it.</p>
         </div>
-
-        <div class="tiers">
-          <article class="tier">
-            <span class="tier-num">Option 1</span>
-            <h3>Roof Repairs</h3>
-            <p class="desc">A specific problem on an otherwise sound roof.</p>
-            <ul>
-              <li>Slipped, cracked or missing tiles</li>
-              <li>Small leaks and storm damage</li>
-              <li>Ridge, verge or flashing repairs</li>
-            </ul>
-            <p class="price-label">Guide price</p>
-            <!-- PLACEHOLDER: GUIDE PRICE – Tier 1 -->
-            <p class="price">£XXX – £X,XXX</p>
-            <!-- PLACEHOLDER: SALES-DATA STAT – Tier 1 -->
-            <p class="stat">[X]% of our customers start here</p>
-            <p class="reassure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>If it only needs a repair, we'll quote a repair.</p>
-            <a class="btn btn-block" href="#calendar" data-tier="Roof Repairs">Book My Call</a>
-          </article>
-
-          <article class="tier">
-            <span class="tier-num">Option 2</span>
-            <h3>Fascias, Soffits &amp; Guttering</h3>
-            <p class="desc">Replacing the roofline on the front, back or whole house.</p>
-            <ul>
-              <li>New uPVC fascias and soffits</li>
-              <li>New guttering and downpipes</li>
-              <li>Rotten timber boards replaced</li>
-            </ul>
-            <p class="price-label">Guide price</p>
-            <!-- PLACEHOLDER: GUIDE PRICE – Tier 2 -->
-            <p class="price">£X,XXX – £X,XXX</p>
-            <!-- PLACEHOLDER: SALES-DATA STAT – Tier 2 -->
-            <p class="stat">[X]% of our customers choose this</p>
-            <p class="reassure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Old materials taken away and the site left tidy.</p>
-            <a class="btn btn-block" href="#calendar" data-tier="Fascias, Soffits & Guttering">Book My Call</a>
-          </article>
-
-          <article class="tier popular">
-            <!-- PLACEHOLDER: move "Most popular" flag to the real best-seller – VERIFY -->
-            <span class="tier-flag">Most popular</span>
-            <span class="tier-num">Option 3</span>
-            <h3>Flat Roof</h3>
-            <p class="desc">A new flat roof on a garage, extension, dormer or porch.</p>
-            <ul>
-              <li>GRP fibreglass, EPDM rubber or felt</li>
-              <li>Old covering stripped and decking checked</li>
-              <li>New trims and edge details</li>
-            </ul>
-            <p class="price-label">Guide price</p>
-            <!-- PLACEHOLDER: GUIDE PRICE – Tier 3 -->
-            <p class="price">£X,XXX – £X,XXX</p>
-            <!-- PLACEHOLDER: SALES-DATA STAT – Tier 3 -->
-            <p class="stat">[X]% of our customers choose this</p>
-            <p class="reassure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Photos at every stage, so you see what's under there.</p>
-            <a class="btn btn-block" href="#calendar" data-tier="Flat Roof">Book My Call</a>
-          </article>
-
-          <article class="tier">
-            <span class="tier-num">Option 4</span>
-            <h3>Full Re-Roof / New Roof</h3>
-            <p class="desc">The whole pitched roof stripped and re-covered, or a brand-new roof.</p>
-            <ul>
-              <li>New tiles or slates, membrane and battens</li>
-              <li>Dry ridge and dry verge systems</li>
-              <li>Leadwork and chimney details</li>
-            </ul>
-            <p class="price-label">Guide price · confirmed at survey</p>
-            <!-- PLACEHOLDER: GUIDE PRICE – Tier 4 (bespoke) -->
-            <p class="price">£X,XXX – £XX,XXX</p>
-            <!-- PLACEHOLDER: SALES-DATA STAT – Tier 4 -->
-            <p class="stat">[X]% of our customers choose this</p>
-            <p class="reassure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>A fixed written price before any work starts.</p>
-            <a class="btn btn-block" href="#calendar" data-tier="Full Re-Roof / New Roof">Book My Call</a>
-          </article>
-        </div>
+        <ul class="chips">
+          <li>Roof Repairs</li>
+          <li>Slipped &amp; Broken Tiles</li>
+          <li>Leaks &amp; Storm Damage</li>
+          <li>Fascias &amp; Soffits</li>
+          <li>Guttering</li>
+          <li>Flat Roofs</li>
+          <li>Leadwork &amp; Chimneys</li>
+          <li>Dry Ridge &amp; Verge</li>
+          <li>Full Re-Roofs</li>
+        </ul>
       </div>
     </section>
 
-    <!-- YOUR OPTIONS explainer -->
     <section class="section">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow">Your options</p>
-          <h2>What affects the final price?</h2>
-          <p>Every quote is bespoke and confirmed after a free look at your roof. These are the main things that move it.</p>
-        </div>
-        <div class="options">
-          <div class="option"><h3>Size &amp; access</h3><p>The size of the roof, its height and how easy it is to reach, including whether scaffolding is needed.</p></div>
-          <div class="option"><h3>Materials</h3><p>Concrete or clay tiles, natural slate, GRP, EPDM or felt. We'll explain the options and costs of each.</p></div>
-          <div class="option"><h3>What's underneath</h3><p>Rotten battens, decking or fascia boards are only found once we look. We'll show you photos before any extra work.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CALENDAR – always visible, own section, normal page flow -->
-    <section class="section section-dark" id="calendar">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow">Next step</p>
-          <h2>Book Your 15-Minute Pre-Appointment Call</h2>
-          <p>Pick a time that suits you. We'll talk through your job, answer your questions and arrange a free look at your roof.</p>
-        </div>
-        <div class="calendar-card embed">
-          <!-- GHL CALENDAR EMBED – PASTED VERBATIM. DO NOT REBUILD. -->
-          <!-- Books a 15-minute pre-appointment call -->
-          <iframe src="https://api.leadconnectorhq.com/widget/booking/x4mzaMwqKyDhuQLKwq34" allow="payment" style="width: 100%;border:none;overflow: hidden;" scrolling="no" id="x4mzaMwqKyDhuQLKwq34_1796032093661"></iframe><br><script src="https://link.msgsndr.com/js/form_embed.js" type="text/javascript"></script>
-          <!-- END GHL CALENDAR EMBED -->
-        </div>
+      <div class="wrap cta-strip">
+        <h2>Ready to see your guide price?</h2>
+        <p>It's free, there's no obligation, and you'll see the price ranges straight away.</p>
+        <a class="btn btn-lg" href="#form">Get Your Free Price Guide</a>
       </div>
     </section>
   </main>
@@ -181,7 +144,7 @@
   <footer class="footer">
     <div class="wrap">
       <div class="footer-grid">
-        <img class="footer-logo" src="/images/logo.webp" alt="JS Roofing" width="400" height="179" loading="lazy" />
+        <img class="footer-logo" src="./logo.webp" alt="JS Roofing" width="400" height="179" loading="lazy" />
         <div>
           <p><strong>JS Roofing</strong></p>
           <p>Roof repairs, re-roofs, flat roofs, guttering, fascias, soffits, leadwork, dry ridge and dry verge.</p>
@@ -200,6 +163,5 @@
     </div>
   </footer>
 
-  <script type="module" src="/src/price-guide.js"></script>
 </body>
 </html>

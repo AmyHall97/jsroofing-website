@@ -5,9 +5,9 @@ Built to the **MASTER META-PROMPT – Two-Stage** spec. Plain HTML/CSS/vanilla J
 | Page | Path | Purpose | Nav CTA |
 |---|---|---|---|
 | 1 | `/` (`index.html`) | Opt-in. Hero copy + 4 trust badges (left), GHL survey (right) | **Get Your Free Price Guide** → `#form` |
-| 2 | `/price-guide` (`price-guide/index.html`) | 4 guide-price cards + always-visible 15-min call calendar | **Book My Call** → `#calendar` |
+| 2 | `/price-guide` (`price-guide.html`) | 4 guide-price cards + always-visible 15-min call calendar | **Book My Call** → `#calendar` |
 
-Shared styles: `src/styles.css` · Images: `public/images/` · Page 2 script: `src/price-guide.js`
+All files sit at the top level (no folders) so GitHub web uploads can't break the structure.
 
 **Non-negotiables built in:** the nav holds only the logo and CTA. There are no phone numbers, emails, addresses or tel:/mailto: links. Every clickable element on Page 1 scrolls to `#form`. Page 1 has no prices. Footers are plain text with no links. The logo has been cropped so the phone number and URL from the original artwork don't appear.
 
