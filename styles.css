@@ -140,7 +140,7 @@ p { margin: 0 0 1em; }
   .tiers { grid-template-columns: repeat(4, 1fr); }
   .reasons { grid-template-columns: repeat(4, 1fr); }
   .options { grid-template-columns: repeat(3, 1fr); }
-  .footer-grid { grid-template-columns: 1fr 1.4fr 1fr; align-items: start; }
+  .footer-grid { grid-template-columns: auto 1fr; align-items: start; column-gap: 3rem; }
   .p2-header { padding: 3.5rem 0; }
   .p2-header .badges { grid-template-columns: repeat(4, 1fr); }
 }
