@@ -104,10 +104,15 @@ p { margin: 0 0 1em; }
 .tier-num { font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 .tier h3 { font-size: 1.3rem; margin: .25rem 0 .4rem; }
 .tier .desc { color: var(--muted); font-size: .95rem; }
+.tier .tagline { margin: 0 0 .3rem; font-size: 1rem; }
+.tier .tagline strong { color: var(--primary); }
 .tier ul { margin: 0 0 1rem; padding-left: 1.1rem; font-size: .95rem; }
 .price { font-size: 1.6rem; font-weight: 700; margin: .25rem 0 .15rem; color: var(--primary); }
 .price-label { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700; }
+.price-vat { font-size: .8rem; color: var(--muted); margin: 0 0 .4rem; }
 .stat { font-size: .9rem; font-weight: 700; color: var(--primary); background: var(--secondary); border-radius: 8px; padding: .5rem .7rem; margin: .6rem 0; }
+.stat svg { flex: none; width: 15px; height: 15px; color: var(--accent); margin-top: 2px; }
+.stat { display: flex; gap: .45rem; align-items: flex-start; }
 .reassure { font-size: .9rem; color: var(--muted); display: flex; gap: .4rem; align-items: flex-start; }
 .reassure svg { flex: none; width: 18px; height: 18px; color: var(--accent); margin-top: 2px; }
 .tier .btn { margin-top: auto; }
