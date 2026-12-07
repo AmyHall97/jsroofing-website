@@ -29,10 +29,10 @@
 - Bespoke/non-standard card uses "Priced at Free Survey" with "tailored to your property" subtext instead of "excl. VAT".
 - Pricing ranges: Terraced £6,200–£8,500; Semi-Detached £7,000–£9,000; Detached £7,800–£10,800; Larger/Non-Standard free survey.
 - Reassurance line consistent across all cards: "Price won't change on the day — confirmed at survey, no hidden extras."
-- Google Tag Manager snippet embedded in `<head>` of all pages; container ID `GTM-NHMZND8K`. Removed prior "tracking code goes here" placeholder comments.
+- Analytics: replaced previous GTM snippet (`GTM-NHMZND8K`) with new snippet using container ID `GTM-N72LRPCS`, added in `<head>` of index.html and price-guide.html so it loads on every page. No other changes permitted in that task.
 
 ## Open questions & assumptions
 
 - Prices are guide ranges; final pricing confirmed at survey.
 - VAT handling assumes residential domestic work (excl. VAT shown); non-standard work uses tailored quote instead.
-- GTM container must be configured on Google's side for tracking to record real data.
+- New GTM container (`GTM-N72LRPCS`) must be configured on Google's side for tracking to record real data.
